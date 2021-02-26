@@ -1,0 +1,2 @@
+Jag har uppdaterat mitt ER-diagram med en många-till-många relation efter att ha bollat med läraren. Med hjälp av det kunde jag sedan uppdatera min databas med de nya additionerna. Jag har även fortsatt utvecklingen av register/login funktioner och förmodar att jag är mestadels klar med det. 
+Nästa gång behöver jag koda huvudsidan (den man kommer till när man är inloggad) och strukturera upp den utifrån mina skisser. CSS tar jag så småningom när jag hittar tiden för det.
