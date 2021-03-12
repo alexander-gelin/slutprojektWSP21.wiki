@@ -1,0 +1,1 @@
+I nuläget försöker jag klura ut hur jag ska kunna skapa en drop-down tabell med mina olika races från DB som options. Sidan för själva skapandet ska vara en process, alltså ska den inte ta dig till en ny sida utan vara steg-för-steg tills man klickar finalize. Behöver nog ta kontakt med läraren för att veta hur jag ska gå tillväga om jag inte får till det på egen hand.
