@@ -1,0 +1,1 @@
+Det är nu möjligt att submitta en karaktär till databasen vilket senare visas på overview-sidan i en lista med hjälp av sessions. Update/Delete funktioner är förmodligen det som jag kommer implementera näst. Har fortfarande inte kunnat bruka min många-till-många relationer vilket jag behöver bolla med läraren om. Det är nog också värt att städa upp webbsidan med lite CSS.
